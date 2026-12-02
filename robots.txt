@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naghamoffers.github.io/sitemap.xml
