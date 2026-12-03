@@ -3,79 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nagham Offers — Honest Paid Surveys, Free Games & Credit Score Guides</title>
-<meta name="description" content="Beginner-friendly, honest guides to paid surveys (UK, Canada, Australia), free mobile merge games, free credit score checks (US) and new social apps. Real pocket money, no hype.">
+<title>Nagham Offers — Paid Surveys, Free Games & Free Credit Checks, Honestly Explained</title>
+<meta name="description" content="One honest list: paid surveys (UK, Canada, Australia), free mobile games, and free credit-score checks (US). What each offer really pays and asks for. No hype.">
 <style>
-:root{--bg:#0f172a;--card:#1e293b;--card2:#16213a;--text:#e2e8f0;--muted:#94a3b8;--accent:#2dd4bf;--accent2:#f59e0b;--link:#7dd3fc}
+:root{--bg:#F6F7F9;--surface:#fff;--ink:#111827;--body:#1F2937;--muted:#4B5563;--line:#E5E7EB;--brand:#1D4ED8;--cta:#047857;--cta-hover:#065F46;--badge-bg:#FEF3C7;--badge-text:#92400E;--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-.wrap{max-width:860px;margin:0 auto;padding:24px 16px 48px}
-header{text-align:center;padding:28px 12px 8px}
-header h1{font-size:2.1rem;letter-spacing:.5px}
-header h1 span{color:var(--accent)}
-.tagline{color:var(--muted);max-width:620px;margin:10px auto 0;font-size:1rem}
-.badge{display:inline-block;margin-top:14px;background:var(--card);border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 14px;font-size:.85rem}
-h2{font-size:1.25rem;margin:30px 0 12px;color:#fff}
-h2 small{color:var(--muted);font-weight:400;font-size:.9rem}
-.grid{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
-a.card{display:block;background:var(--card);border:1px solid #334155;border-radius:12px;padding:14px 16px;color:var(--text);text-decoration:none;transition:border-color .15s,transform .15s}
-a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
-a.card b{display:block;font-size:1rem;color:#fff}
-a.card i{font-style:normal;color:var(--muted);font-size:.88rem}
-.pill{display:inline-block;font-size:.72rem;font-weight:700;border-radius:6px;padding:2px 8px;margin-bottom:6px;background:#0b3b36;color:var(--accent)}
-.pill.hot{background:#3d2c02;color:var(--accent2)}
-.follow{background:var(--card2);border:1px solid #334155;border-radius:12px;padding:18px;text-align:center}
-.follow a{display:inline-block;margin:6px 6px 0;background:var(--accent);color:#06281f;font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none}
-.follow a.wa{background:#22c55e;color:#052e12}
-.note{color:var(--muted);font-size:.85rem;text-align:center;margin-top:26px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:var(--body);background:var(--bg)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 48px}
+a:focus{outline:3px solid var(--brand);outline-offset:2px}
+header{position:sticky;top:0;background:var(--surface);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding-top:0;padding-bottom:0}
+.logo{font-weight:800;color:var(--ink);font-size:17px}
+.logo i{font-style:normal;color:var(--brand)}
+.hmeta{font-size:13px;color:var(--muted)}
+.hero{text-align:center;padding:32px 0 8px}
+.eyebrow{display:inline-block;background:#EFF6FF;color:#1E40AF;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+h1{font-size:clamp(1.75rem,1.35rem+2vw,2.44rem);line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:14px 0 10px}
+.sub{font-size:17px;color:var(--muted);max-width:55ch;margin:0 auto}
+.disclosure{font-size:14px;color:var(--muted);max-width:58ch;margin:12px auto 0}
+.trust{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;margin:16px 0 20px;font-size:14px;color:var(--body)}
+.trust span::before{content:"✓ ";color:var(--cta);font-weight:800}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--cta);color:#fff;font-weight:700;font-size:17px;border-radius:12px;text-decoration:none;padding:12px 20px}
+.btn:hover{background:var(--cta-hover)}
+.hero .btn{max-width:420px;margin:0 auto}
+h2{font-size:1.56rem;line-height:1.2;color:var(--ink);margin:40px 0 6px;border-left:4px solid var(--brand);padding-left:10px}
+.h2sub{color:var(--muted);font-size:15px;margin:0 0 14px 14px}
+h3{font-size:1.25rem;line-height:1.3;color:var(--ink)}
+.steps{display:grid;gap:10px;margin-top:14px}
+@media(min-width:560px){.steps{grid-template-columns:1fr 1fr 1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.num{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.steps-note{font-size:14px;color:var(--muted);margin-top:10px}
+.grid{display:grid;gap:12px}
+@media(min-width:560px){.grid2{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.tile{display:inline-flex;width:44px;height:44px;border-radius:12px;align-items:center;justify-content:center;font-size:22px;margin-bottom:10px}
+.t-survey{background:#EFF6FF}.t-game{background:#F5F3FF}.t-credit{background:#ECFDF5}
+.card h3{margin-bottom:6px}
+.card p{font-size:15px;color:var(--muted)}
+.meta{font-size:13px;color:var(--muted);margin-top:10px}
+.card .go{display:inline-flex;align-items:center;min-height:48px;color:var(--brand);font-weight:700;text-decoration:none}
+.offer{position:relative}
+.rank{position:absolute;top:16px;right:16px;background:var(--brand);color:#fff;font-weight:800;border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--badge-text);font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:2px}
+.offer .btn{margin-top:14px;width:100%}
+.reassure{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.band{background:#EFF6FF;border-radius:var(--radius);padding:24px 20px;margin-top:40px}
+.band h2{border:0;padding:0;margin:0 0 6px}
+.band p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.band .row{display:grid;gap:10px}
+@media(min-width:560px){.band .row{grid-template-columns:1fr 1fr}}
+.tg{background:#229ED9;color:#082F49}
+.wa{background:#25D366;color:#052E16}
+.tg:hover{background:#1B87BD}.wa:hover{background:#1FB857}
+.group{font-size:17px;color:var(--ink);margin:20px 0 10px}
+a.rowlink{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-height:56px;text-decoration:none;color:var(--body);margin-bottom:10px}
+a.rowlink:hover{border-color:var(--brand)}
+a.rowlink .em{font-size:24px}
+a.rowlink b{color:var(--ink);font-size:16px;display:block}
+a.rowlink small{color:var(--muted);font-size:14px}
+a.rowlink .chev{margin-left:auto;color:var(--brand);font-weight:800;font-size:20px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 16px;margin-bottom:10px}
+summary{min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--ink);cursor:pointer;font-size:16px}
+details p{font-size:15px;color:var(--muted);padding:0 0 14px}
+.final{text-align:center;margin-top:40px}
+.final p{font-size:17px;color:var(--ink);margin-bottom:14px}
+.final .btn{max-width:420px;margin:0 auto}
+footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-<h1>Nagham <span>Offers</span></h1>
-<p class="tagline">Honest beginner guides to earning pocket money online: paid surveys, free games and free credit-score checks. No hype, no promises of riches — just what each offer actually pays and what it asks you to do.</p>
-<span class="badge">Real pocket money · No hype · Beginner friendly</span>
-</header>
+<header><div class="wrap"><div class="logo">● Nagham <i>Offers</i></div><div class="hmeta">Updated Dec 2026 · US · UK · CA · AU</div></div></header>
+<main class="wrap">
 
-<h2>Start here <small>— the two beginner guides</small></h2>
+<section class="hero">
+<span class="eyebrow">Free to use · No card needed for most</span>
+<h1>Paid surveys, free games &amp; free credit checks — in one honest list.</h1>
+<p class="sub">Every site below is free to join or play. We check them, note what each one really asks for, and update the list monthly. No earnings are guaranteed — surveys pay small amounts for your time.</p>
+<p class="disclosure">Disclosure: some links are affiliate links — we may earn a commission at no cost to you. That never changes an offer's price to you.</p>
+<div class="trust"><span>Free to join</span><span>No card for most</span><span>Checked Dec 2026</span><span>US · UK · CA · AU</span></div>
+<a class="btn" href="#top-offers">See today's top 5 offers ↓</a>
+</section>
+
+<section>
+<h2>How this works</h2>
+<div class="steps">
+<div class="step"><span class="num">1</span>Pick an offer below</div>
+<div class="step"><span class="num">2</span>Sign up or play free on their site</div>
+<div class="step"><span class="num">3</span>Get paid, play, or see your score</div>
+</div>
+<p class="steps-note">You sign up on the provider's own site — we never ask for your password or card details here.</p>
+</section>
+
+<section>
+<h2>Start with a guide</h2>
+<div class="grid grid2">
+<div class="card"><span class="tile t-survey">📋</span><h3>New to paid surveys? Read this first</h3><p>How survey sites really pay, typical rates, and how to avoid time-wasters.</p><div class="meta">4-min read · UK · CA · AU</div><a class="go" href="https://telegra.ph/Best-Paid-Survey-Sites-for-Beginners-UK-Canada-Australia-12-02-2" rel="sponsored noopener">Read the guide →</a></div>
+<div class="card"><span class="tile t-game">🎮</span><h3>Free merge games that are actually fun</h3><p>The best free merge games for your phone, picked for fun — not ads.</p><div class="meta">3-min read · Worldwide · Mobile</div><a class="go" href="https://telegra.ph/Best-Free-Merge-Games-for-Mobile-12-02-4" rel="sponsored noopener">See the games →</a></div>
+</div>
+</section>
+
+<section id="top-offers">
+<h2>Top offers — checked Dec 2026</h2>
+<p class="h2sub">Ordered by how easy they are to start and how little they ask for — not just by payout.</p>
 <div class="grid">
-<a class="card" href="https://telegra.ph/Best-Paid-Survey-Sites-for-Beginners-UK-Canada-Australia-12-02-2"><span class="pill">GUIDE</span><b>Best paid survey sites for beginners</b><i>UK / Canada / Australia — what your first survey really pays</i></a>
-<a class="card" href="https://telegra.ph/Best-Free-Merge-Games-for-Mobile-12-02-4"><span class="pill">GUIDE</span><b>Best free merge games for mobile</b><i>Fun, free and actually worth your time</i></a>
-</div>
 
-<h2>Top offers, explained honestly</h2>
-<div class="grid">
-<a class="card" href="https://telegra.ph/Free-Credit-Score-Check---TransUnion-US-12-02-2"><span class="pill hot">TOP PAYOUT</span><b>Free credit score check — TransUnion</b><i>US · free score check, explained step by step</i></a>
-<a class="card" href="https://telegra.ph/Get-Paid-for-Your-First-Survey-UK-Canada-Australia-12-02"><span class="pill">SURVEY</span><b>Get paid for your first survey</b><i>UK / Canada / Australia · a few minutes to start</i></a>
-<a class="card" href="https://telegra.ph/Blitz-Merge---Free-Casual-Merge-Game-for-Mobile-12-02"><span class="pill">GAME</span><b>Blitz Merge — free casual merge game</b><i>Mobile · worldwide</i></a>
-<a class="card" href="https://telegra.ph/Free-Credit-Score-on-Mobile---Credit-Karma-US-12-02"><span class="pill">CREDIT</span><b>Free credit score on mobile — Credit Karma</b><i>US · check your score free on your phone</i></a>
-<a class="card" href="https://telegra.ph/Wizz-App---Sign-Up-Free-Android-12-02-2"><span class="pill">APP</span><b>Wizz App — sign up free</b><i>Android · new people, new chats</i></a>
-</div>
+<div class="card offer"><span class="rank">1</span><span class="tile t-credit">📊</span><h3>TransUnion — free credit score check<span class="badge">Top payout</span></h3><p>See your credit score free, explained step by step before you click.</p><div class="meta">Free · US</div><a class="btn" href="https://telegra.ph/Free-Credit-Score-Check---TransUnion-US-12-02-2" rel="sponsored noopener">Check my score free</a><p class="reassure">Checking your own score does not hurt it</p></div>
 
-<h2>More free offers</h2>
-<div class="grid">
-<a class="card" href="https://telegra.ph/SoFi--Track-Your-Credit-Score-Free-US-12-02"><b>SoFi — track your credit score free</b><i>US</i></a>
-<a class="card" href="https://telegra.ph/Experian--Free-Credit-Report-Check-US-12-02"><b>Experian — free credit report check</b><i>US</i></a>
-<a class="card" href="https://telegra.ph/Free-VPN-for-Windows-US-12-02"><b>Free VPN for Windows</b><i>US · desktop</i></a>
-<a class="card" href="https://telegra.ph/Tap-Dash--Free-Game-on-Windows-AUCAGBUS-12-02"><b>Tap Dash — free game on Windows</b><i>AU / CA / GB / US</i></a>
-<a class="card" href="https://telegra.ph/Sign-Up--Verify-Free--iPhone-App-US-12-02"><b>Sign up &amp; verify free — iPhone app</b><i>US</i></a>
-<a class="card" href="https://telegra.ph/Wisepal--Compare-Savings--Plans-US-12-02"><b>Wisepal — compare savings &amp; plans</b><i>US</i></a>
-<a class="card" href="https://telegra.ph/Free-Unique-Boxers--Free-Trial-Subscription-EUUK-12-02"><b>Free Unique Boxers — free trial</b><i>EU / UK</i></a>
-<a class="card" href="https://telegra.ph/ClickTray--Auto-Clicker--AFK-Tool-US-12-02"><b>ClickTray — auto clicker &amp; AFK tool</b><i>US · desktop</i></a>
-<a class="card" href="https://telegra.ph/Sonda-Cash--Paid-Surveys-App-AUCADEGBUS-12-02"><b>Sonda Cash — paid surveys app</b><i>AU / CA / DE / GB / US</i></a>
-<a class="card" href="https://telegra.ph/Liberty-Mutual--Free-Auto-Insurance-Quote-US-12-02"><b>Liberty Mutual — free auto insurance quote</b><i>US</i></a>
-</div>
+<div class="card offer"><span class="rank">2</span><span class="tile t-survey">📋</span><h3>Your first paid survey<span class="badge">Easiest start</span></h3><p>Complete your first survey and see exactly how paid surveys work.</p><div class="meta">Free · A few minutes · UK · CA · AU</div><a class="btn" href="https://telegra.ph/Get-Paid-for-Your-First-Survey-UK-Canada-Australia-12-02" rel="sponsored noopener">Start free</a><p class="reassure">No card required</p></div>
 
-<h2>Follow new offers</h2>
-<div class="follow">
-<p>New guides and offers every week — pick your channel:</p>
-<a href="https://t.me/naghamoffers">Telegram @naghamoffers</a>
-<a class="wa" href="https://whatsapp.com/channel/0029Vb9ooxS89inZCU1qi234">WhatsApp Channel</a>
-</div>
+<div class="card offer"><span class="rank">3</span><span class="tile t-credit">📱</span><h3>Credit Karma — score on mobile</h3><p>Check and track your credit score free, right on your phone.</p><div class="meta">Free · US · Mobile</div><a class="btn" href="https://telegra.ph/Free-Credit-Score-on-Mobile---Credit-Karma-US-12-02" rel="sponsored noopener">Check my score free</a><p class="reassure">No card required</p></div>
 
-<p class="note">Some links on this page are affiliate links; they cost you nothing extra and help keep the guides free. Earnings from surveys and apps are small pocket money — anyone promising riches is lying to you.</p>
+<div class="card offer"><span class="rank">4</span><span class="tile t-game">🧩</span><h3>Blitz Merge — free merge game</h3><p>A casual merge game that is genuinely fun in short sessions.</p><div class="meta">Free · Worldwide · Mobile</div><a class="btn" href="https://telegra.ph/Blitz-Merge---Free-Casual-Merge-Game-for-Mobile-12-02" rel="sponsored noopener">Play free now</a><p class="reassure">Free to play — optional in-app purchases</p></div>
+
+<div class="card offer"><span class="rank">5</span><span class="tile t-credit">📈</span><h3>SoFi — track your score free</h3><p>Track your credit score free and watch it change over time.</p><div class="meta">Free · US · Mobile</div><a class="btn" href="https://telegra.ph/SoFi--Track-Your-Credit-Score-Free-US-12-02" rel="sponsored noopener">Track my score free</a><p class="reassure">No card required</p></div>
+
 </div>
+</section>
+
+<section class="band">
+<h2>Get new offers when we add them</h2>
+<p>1–2 posts a week. No spam, no "guaranteed income" nonsense. Leave anytime.</p>
+<div class="row">
+<a class="btn tg" href="https://t.me/naghamoffers" rel="noopener">✈ Join on Telegram</a>
+<a class="btn wa" href="https://whatsapp.com/channel/0029Vb9ooxS89inZCU1qi234" rel="noopener">💬 Join on WhatsApp</a>
+</div>
+</section>
+
+<section>
+<h2>More offers</h2>
+
+<div class="group">💬 Paid surveys &amp; sign-up apps</div>
+<a class="rowlink" href="https://telegra.ph/Sonda-Cash--Paid-Surveys-App-AUCADEGBUS-12-02" rel="sponsored noopener"><span class="em">📝</span><span><b>Sonda Cash — paid surveys app</b><small>Free · AU · CA · DE · UK · US</small></span><span class="chev">→</span></a>
+<a class="rowlink" href="https://telegra.ph/Wizz-App---Sign-Up-Free-Android-12-02-2" rel="sponsored noopener"><span class="em">👋</span><span><b>Wizz App — sign up free</b><small>Free · Android · AU · CA · DE · FR · UK · IT · NL · SE · US</small></span><span class="chev">→</span></a>
+<a class="rowlink" href="https://telegra.ph/Sign-Up--Verify-Free--iPhone-App-US-12-02" rel="sponsored noopener"><span class="em">📲</span><span><b>Sign up &amp; verify — iPhone app</b><small>Free · US · iPhone</small></span><span class="chev">→</span></a>
+<a class="rowlink" href="https://telegra.ph/Free-Unique-Boxers--Free-Trial-Subscription-EUUK-12-02" rel="sponsored noopener"><span class="em">🎁</span><span><b>Free Unique Boxers — free trial</b><small>Free trial · EU · UK · Mobile</small></span><span class="chev">→</span></a>
+
+<div class="group">🎮 Free games &amp; tools</div>
+<a class="rowlink" href="https://telegra.ph/Tap-Dash--Free-Game-on-Windows-AUCAGBUS-12-02" rel="sponsored noopener"><span class="em">🖱️</span><span><b>Tap Dash — free game on Windows</b><small>Free · AU · CA · UK · US · Desktop</small></span><span class="chev">→</span></a>
+<a class="rowlink" href="https://telegra.ph/Free-VPN-for-Windows-US-12-02" rel="sponsored noopener"><span class="em">🔒</span><span><b>Free VPN for Windows</b><small>Free · US · Desktop</small></span><span class="chev">→</span></a>
+<a class="rowlink" href="https://telegra.ph/ClickTray--Auto-Clicker--AFK-Tool-US-12-02" rel="sponsored noopener"><span class="em">⚙️</span><span><b>ClickTray — auto clicker &amp; AFK tool</b><small>Free · US · Desktop</small></span><span class="chev">→</span></a>
+
+<div class="group">📊 Credit &amp; money</div>
+<a class="rowlink" href="https://telegra.ph/Experian--Free-Credit-Report-Check-US-12-02" rel="sponsored noopener"><span class="em">📄</span><span><b>Experian — free credit report check</b><small>Free · US · Mobile</small></span><span class="chev">→</span></a>
+<a class="rowlink" href="https://telegra.ph/Wisepal--Compare-Savings--Plans-US-12-02" rel="sponsored noopener"><span class="em">💰</span><span><b>Wisepal — compare savings &amp; plans</b><small>Free · US</small></span><span class="chev">→</span></a>
+<a class="rowlink" href="https://telegra.ph/Liberty-Mutual--Free-Auto-Insurance-Quote-US-12-02" rel="sponsored noopener"><span class="em">🚗</span><span><b>Liberty Mutual — free auto quote</b><small>Free quote · US · Mobile</small></span><span class="chev">→</span></a>
+</section>
+
+<section>
+<h2>Honest answers</h2>
+<details><summary>How much can I actually earn from surveys?</summary><p>Small pocket money — think a few dollars to a few tens of dollars a month for a beginner who does a few surveys a week. Anyone promising a full income from surveys is not telling the truth.</p></details>
+<details><summary>Is checking my credit score really free — and does it hurt my score?</summary><p>The checks listed here are free, and checking your own score is a "soft" check — it does not hurt your score. Always confirm the terms on the provider's own site before you sign up.</p></details>
+<details><summary>Why are the games free?</summary><p>Free games make money from ads and optional in-app purchases. You never have to buy anything to play the games listed here.</p></details>
+<details><summary>How do you choose these offers?</summary><p>Free to start, available in the countries shown, no purchase required, and clear about what they ask for. If an offer changes its terms or starts asking for things we would not accept ourselves, it comes off the list.</p></details>
+</section>
+
+<section class="final">
+<p>Start with the top 5 — they are the easiest wins on this page.</p>
+<a class="btn" href="#top-offers">Back to the top 5 offers ↑</a>
+</section>
+
+<footer>
+<p>Disclosure: Nagham Offers may earn a commission from some links on this page, at no cost to you. Offers change — check the terms on the provider's site. Availability varies by country. Earnings are not guaranteed.</p>
+<p style="margin-top:8px">© 2026 Nagham Offers</p>
+</footer>
+
+</main>
 </body>
 </html>
