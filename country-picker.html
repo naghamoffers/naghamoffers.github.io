@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Where Are You From? — Pick Your Offer | Nagham Offers</title>
-<meta name="description" content="Our offers depend on your country. Pick where you live and we will show you the one offer that actually fits you — paid surveys, a free US credit check, or a free mobile game.">
+<meta name="description" content="Answer 3 quick questions and we will show you the one offer that actually fits your country — paid surveys, a free US credit check, or a free mobile game that works worldwide.">
 <style>
 :root{--bg:#F6F7F9;--surface:#fff;--ink:#111827;--body:#1F2937;--muted:#4B5563;--line:#E5E7EB;--brand:#1D4ED8;--cta:#047857;--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:var(--body);background:var(--bg)}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px 48px}
-a:focus{outline:3px solid var(--brand);outline-offset:2px}
+a:focus,button:focus{outline:3px solid var(--brand);outline-offset:2px}
 header{position:sticky;top:0;background:var(--surface);border-bottom:1px solid var(--line);z-index:5}
 header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding-top:0;padding-bottom:0}
 .logo{font-weight:800;color:var(--ink);font-size:17px}
@@ -21,7 +21,36 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;min-h
 h1{font-size:clamp(1.9rem,1.5rem+2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:14px 0 10px}
 .sub{font-size:17px;color:var(--muted);max-width:52ch;margin:0 auto}
 .disclosure{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--muted);margin:20px auto 0;text-align:left;max-width:640px}
-.pick{display:grid;gap:14px;margin-top:28px}
+/* --- Quiz --- */
+.quiz{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:24px 20px;margin:28px auto 0;max-width:640px}
+.quiz .qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.quiz .qcount{font-size:13px;font-weight:700;color:var(--brand);letter-spacing:.04em;text-transform:uppercase}
+.quiz .qback{background:none;border:none;color:var(--muted);font-size:14px;cursor:pointer;padding:8px 4px;min-height:44px}
+.quiz .qback:hover{color:var(--brand)}
+.qbar{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin-bottom:18px}
+.qbar i{display:block;height:100%;background:var(--brand);border-radius:999px;transition:width .25s ease}
+.quiz h2{font-size:22px;color:var(--ink);line-height:1.25;margin-bottom:14px}
+.qopts{display:grid;gap:12px}
+button.qopt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:14px 18px;min-height:56px;font-size:17px;font-weight:600;color:var(--body);cursor:pointer;font-family:inherit}
+button.qopt:hover{border-color:var(--brand);background:#EFF6FF}
+button.qopt .flag{font-size:28px;line-height:1;flex:0 0 auto}
+button.qopt small{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:1px}
+button.qopt .chev{margin-left:auto;color:var(--brand);font-weight:800;font-size:22px;flex:0 0 auto}
+.qstep{display:none}
+.qstep.active{display:block}
+.qresult{text-align:center}
+.qresult .ricon{font-size:44px;line-height:1;margin-bottom:8px}
+.qresult h2{margin-bottom:8px}
+.qresult p{color:var(--muted);max-width:48ch;margin:0 auto 10px}
+.qresult p.qnote{color:var(--body);font-size:15px}
+a.qcta{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--cta);color:#fff;font-weight:800;font-size:18px;text-decoration:none;border-radius:14px;padding:16px 20px;min-height:56px;margin-top:16px}
+a.qcta:hover{background:#065F46}
+.qrestart{background:none;border:none;color:var(--muted);font-size:14px;cursor:pointer;margin-top:14px;padding:8px;min-height:44px;font-family:inherit}
+.qrestart:hover{color:var(--brand)}
+/* --- Direct pick cards --- */
+.picktitle{font-size:20px;color:var(--ink);text-align:center;margin-top:40px}
+.picksub{font-size:15px;color:var(--muted);text-align:center;margin-top:4px}
+.pick{display:grid;gap:14px;margin-top:20px}
 a.pickcard{display:flex;align-items:center;gap:16px;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:22px 20px;min-height:96px;text-decoration:none;color:var(--body)}
 a.pickcard:hover{border-color:var(--brand)}
 a.pickcard .flag{font-size:40px;line-height:1;flex:0 0 auto}
@@ -31,6 +60,13 @@ a.pickcard .chev{margin-left:auto;color:var(--brand);font-weight:800;font-size:2
 .note{font-size:14px;color:var(--muted);text-align:center;margin-top:18px}
 footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-size:13px;color:var(--muted)}
 </style>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpg64yzsjq");
+</script>
 </head>
 <body>
 <header><div class="wrap"><div class="logo">● Nagham <i>Offers</i></div><div class="hmeta">Honest offers · No hype</div></div></header>
@@ -39,9 +75,58 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
 <section class="hero">
 <span class="eyebrow">One offer per country — no wasted clicks</span>
 <h1>Where are you from?</h1>
-<p class="sub">Our offers only work in certain countries, so instead of one long list that wastes your time, pick your country and we will show you the single offer that fits you.</p>
+<p class="sub">Our offers only work in certain countries. Answer 3 quick questions and we will send you straight to the one offer that actually fits you — or pick your country directly below.</p>
 <p class="disclosure">Disclosure: the pages linked below contain affiliate links. If you sign up through them, Nagham Offers may earn a commission at no cost to you. Everything listed is free to join or play.</p>
 </section>
+
+<section class="quiz" id="quiz" aria-label="Find your offer — 3 quick questions">
+  <div class="qstep active" data-step="1">
+    <div class="qhead"><span class="qcount">Question 1 of 3</span></div>
+    <div class="qbar"><i style="width:33%"></i></div>
+    <h2>Where do you live?</h2>
+    <div class="qopts">
+      <button type="button" class="qopt" data-q="country" data-v="us"><span class="flag">🇺🇸</span><span>United States</span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="country" data-v="uk"><span class="flag">🇬🇧</span><span>United Kingdom</span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="country" data-v="ca"><span class="flag">🇨🇦</span><span>Canada</span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="country" data-v="au"><span class="flag">🇦🇺</span><span>Australia</span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="country" data-v="other"><span class="flag">🌍</span><span>Somewhere else</span><span class="chev">→</span></button>
+    </div>
+  </div>
+
+  <div class="qstep" data-step="2">
+    <div class="qhead"><span class="qcount">Question 2 of 3</span><button type="button" class="qback" data-back="1">← Back</button></div>
+    <div class="qbar"><i style="width:66%"></i></div>
+    <h2>What are you looking for?</h2>
+    <div class="qopts">
+      <button type="button" class="qopt" data-q="want" data-v="surveys"><span class="flag">📝</span><span>Paid surveys<small>Share your opinion, earn pocket money</small></span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="want" data-v="credit"><span class="flag">📊</span><span>A free credit score check<small>See your score without paying</small></span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="want" data-v="game"><span class="flag">🎮</span><span>Play a free game<small>A casual mobile game, free to play</small></span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="want" data-v="browsing"><span class="flag">👀</span><span>Just browsing<small>Show me what fits my country</small></span><span class="chev">→</span></button>
+    </div>
+  </div>
+
+  <div class="qstep" data-step="3">
+    <div class="qhead"><span class="qcount">Question 3 of 3</span><button type="button" class="qback" data-back="2">← Back</button></div>
+    <div class="qbar"><i style="width:100%"></i></div>
+    <h2>What are you using right now?</h2>
+    <div class="qopts">
+      <button type="button" class="qopt" data-q="device" data-v="phone"><span class="flag">📱</span><span>Phone or tablet</span><span class="chev">→</span></button>
+      <button type="button" class="qopt" data-q="device" data-v="computer"><span class="flag">💻</span><span>Computer</span><span class="chev">→</span></button>
+    </div>
+  </div>
+
+  <div class="qstep qresult" data-step="result">
+    <div class="ricon" id="rIcon">🎮</div>
+    <h2 id="rTitle">Here is your match</h2>
+    <p id="rText"></p>
+    <p class="qnote" id="rNote"></p>
+    <a class="qcta" id="rCta" href="merge-game.html">Continue →</a>
+    <br><button type="button" class="qrestart" id="rRestart">↺ Start the questions over</button>
+  </div>
+</section>
+
+<h2 class="picktitle">Prefer to pick directly?</h2>
+<p class="picksub">Tap your country — same honest routing, no questions.</p>
 
 <div class="pick">
 <a class="pickcard" href="surveys-uk-ca-au.html"><span class="flag">🇬🇧</span><span><b>United Kingdom · Canada · Australia</b><small>Paid surveys — start your first survey in about 10 minutes</small></span><span class="chev">→</span></a>
@@ -57,5 +142,94 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
 </footer>
 
 </main>
+<script>
+(function(){
+  var answers = {country:null, want:null, device:null};
+  var steps = document.querySelectorAll('.qstep');
+  function show(name){
+    steps.forEach(function(s){ s.classList.toggle('active', s.getAttribute('data-step') === String(name)); });
+    var quiz = document.getElementById('quiz');
+    if (quiz) { quiz.scrollIntoView({behavior:'smooth', block:'nearest'}); }
+  }
+  var NAMES = {us:'the United States', uk:'the United Kingdom', ca:'Canada', au:'Australia', other:'your country'};
+  function route(){
+    var c = answers.country, w = answers.want, d = answers.device;
+    var surveysC = (c==='uk'||c==='ca'||c==='au');
+    var r = {};
+    if (w === 'game') {
+      r = {page:'merge-game.html', icon:'🎮', title:'The free game is your match',
+           text:'Blitz Merge is free to play and works worldwide — including ' + NAMES[c] + '. No sign-up fee, no catch.'};
+    } else if (c === 'other') {
+      var wantTxt = w==='surveys' ? 'The paid surveys we list are only open to the UK, Canada and Australia'
+                  : w==='credit' ? 'The free credit score check we list is only open to the United States'
+                  : 'The offers we list are country-limited';
+      r = {page:'merge-game.html', icon:'🌍', title:'One honest heads-up first',
+           text: wantTxt + ', so it is not available in your country. The good news: Blitz Merge is free and works worldwide, so that is your match instead.'};
+    } else if (w === 'surveys' && !surveysC) { /* US + surveys */
+      r = {page:'merge-game.html', icon:'🌍', title:'One honest heads-up first',
+           text:'The paid surveys we list are only open to the UK, Canada and Australia, so they are not available in the United States. The good news: Blitz Merge is free and works worldwide, so that is your match instead.'};
+    } else if (w === 'credit' && c !== 'us') { /* UK/CA/AU + credit */
+      r = {page:'merge-game.html', icon:'🌍', title:'One honest heads-up first',
+           text:'The free credit score check we list is provided by TransUnion for the United States only, so it is not available in ' + NAMES[c] + '. The good news: Blitz Merge is free and works worldwide, so that is your match instead.'};
+    } else if (w === 'credit' && c === 'us') {
+      r = {page:'credit-score-usa.html', icon:'📊', title:'Your match: the free credit score check',
+           text:'You are in the United States, so you qualify for the free TransUnion credit score check. It costs nothing and you sign up on TransUnion\u2019s own site.'};
+    } else if (w === 'surveys' && surveysC) {
+      r = {page:'surveys-uk-ca-au.html', icon:'📝', title:'Your match: paid surveys',
+           text:'You are in ' + NAMES[c] + ', so you qualify for the paid surveys we list. Your first survey takes about 10 minutes and joining is free.'};
+    } else { /* just browsing */
+      if (c === 'us') {
+        r = {page:'credit-score-usa.html', icon:'📊', title:'Start here: the free credit score check',
+             text:'For visitors from the United States, the free TransUnion credit score check is the best place to start. It costs nothing and you sign up on TransUnion\u2019s own site.'};
+      } else if (surveysC) {
+        r = {page:'surveys-uk-ca-au.html', icon:'📝', title:'Start here: paid surveys',
+             text:'For visitors from ' + NAMES[c] + ', paid surveys are the best place to start. Your first survey takes about 10 minutes and joining is free.'};
+      } else {
+        r = {page:'merge-game.html', icon:'🎮', title:'Start here: the free game',
+             text:'Blitz Merge is free to play and works worldwide — including ' + NAMES[c] + '.'};
+      }
+    }
+    if (r.page === 'merge-game.html') {
+      r.note = (d === 'computer')
+        ? 'One tip: Blitz Merge is played on a phone or tablet — the next page has a QR code so you can open it on your phone.'
+        : 'You are on a phone or tablet already, so you can start playing straight away.';
+      r.cta = 'See the free game →';
+    } else if (r.page === 'credit-score-usa.html') {
+      r.note = 'Free to check — no payment and no obligation.';
+      r.cta = 'Check my free credit score →';
+    } else {
+      r.note = 'Free to join — your first survey takes about 10 minutes.';
+      r.cta = 'Start your first survey →';
+    }
+    return r;
+  }
+  document.querySelectorAll('.qopt').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var q = btn.getAttribute('data-q');
+      answers[q] = btn.getAttribute('data-v');
+      if (q === 'country') { show(2); }
+      else if (q === 'want') { show(3); }
+      else if (q === 'device') {
+        var r = route();
+        document.getElementById('rIcon').textContent = r.icon;
+        document.getElementById('rTitle').textContent = r.title;
+        document.getElementById('rText').textContent = r.text;
+        document.getElementById('rNote').textContent = r.note;
+        var cta = document.getElementById('rCta');
+        cta.setAttribute('href', r.page);
+        cta.textContent = r.cta;
+        show('result');
+      }
+    });
+  });
+  document.querySelectorAll('.qback').forEach(function(btn){
+    btn.addEventListener('click', function(){ show(btn.getAttribute('data-back')); });
+  });
+  document.getElementById('rRestart').addEventListener('click', function(){
+    answers = {country:null, want:null, device:null};
+    show(1);
+  });
+})();
+</script>
 </body>
 </html>
