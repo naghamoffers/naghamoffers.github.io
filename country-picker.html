@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Where Are You From? — Pick Your Offer | Nagham Offers</title>
-<meta name="description" content="Answer 3 quick questions and we will show you the one offer that actually fits your country — paid surveys, a free US credit check, or a free mobile game that works worldwide.">
+<meta name="description" content="Answer 3 quick questions and we will show you the one offer that actually fits your country — paid surveys or a free US credit check.">
 <style>
 :root{--bg:#F6F7F9;--surface:#fff;--ink:#111827;--body:#1F2937;--muted:#4B5563;--line:#E5E7EB;--brand:#1D4ED8;--cta:#047857;--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -76,7 +76,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
 <span class="eyebrow">One offer per country — no wasted clicks</span>
 <h1>Where are you from?</h1>
 <p class="sub">Our offers only work in certain countries. Answer 3 quick questions and we will send you straight to the one offer that actually fits you — or pick your country directly below.</p>
-<p class="disclosure">Disclosure: the pages linked below contain affiliate links. If you sign up through them, Nagham Offers may earn a commission at no cost to you. Everything listed is free to join or play.</p>
+<p class="disclosure">Disclosure: the pages linked below contain affiliate links. If you sign up through them, Nagham Offers may earn a commission at no cost to you. Everything listed is free to join.</p>
 </section>
 
 <section class="quiz" id="quiz" aria-label="Find your offer — 3 quick questions">
@@ -100,7 +100,6 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
     <div class="qopts">
       <button type="button" class="qopt" data-q="want" data-v="surveys"><span class="flag">📝</span><span>Paid surveys<small>Share your opinion, earn pocket money</small></span><span class="chev">→</span></button>
       <button type="button" class="qopt" data-q="want" data-v="credit"><span class="flag">📊</span><span>A free credit score check<small>See your score without paying</small></span><span class="chev">→</span></button>
-      <button type="button" class="qopt" data-q="want" data-v="game"><span class="flag">🎮</span><span>Play a free game<small>A casual mobile game, free to play</small></span><span class="chev">→</span></button>
       <button type="button" class="qopt" data-q="want" data-v="browsing"><span class="flag">👀</span><span>Just browsing<small>Show me what fits my country</small></span><span class="chev">→</span></button>
     </div>
   </div>
@@ -116,11 +115,11 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
   </div>
 
   <div class="qstep qresult" data-step="result">
-    <div class="ricon" id="rIcon">🎮</div>
+    <div class="ricon" id="rIcon">🌍</div>
     <h2 id="rTitle">Here is your match</h2>
     <p id="rText"></p>
     <p class="qnote" id="rNote"></p>
-    <a class="qcta" id="rCta" href="merge-game.html">Continue →</a>
+    <a class="qcta" id="rCta" href="index.html">Continue →</a>
     <br><button type="button" class="qrestart" id="rRestart">↺ Start the questions over</button>
   </div>
 </section>
@@ -131,10 +130,9 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
 <div class="pick">
 <a class="pickcard" href="surveys-uk-ca-au.html"><span class="flag">🇬🇧</span><span><b>United Kingdom · Canada · Australia</b><small>Paid surveys — start your first survey in about 10 minutes</small></span><span class="chev">→</span></a>
 <a class="pickcard" href="credit-score-usa.html"><span class="flag">🇺🇸</span><span><b>United States</b><small>Free credit score check from TransUnion</small></span><span class="chev">→</span></a>
-<a class="pickcard" href="merge-game.html"><span class="flag">🌍</span><span><b>Anywhere else in the world</b><small>Blitz Merge — a free mobile game for phone &amp; tablet</small></span><span class="chev">→</span></a>
+<a class="pickcard" href="https://t.me/naghamoffers"><span class="flag">🌍</span><span><b>Anywhere else in the world</b><small>No offer open in your country right now — follow our Telegram and we will post new ones when they open</small></span><span class="chev">→</span></a>
 </div>
 
-<p class="note">In the US, UK, Canada or Australia? You can also play the <a href="merge-game.html">free mobile game</a> — it works everywhere.</p>
 
 <footer>
 <p>Disclosure: Nagham Offers may earn a commission from links on the pages above, at no cost to you. Offers change — check the terms on the provider's site. Availability varies by country. Earnings are not guaranteed.</p>
@@ -156,21 +154,18 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
     var c = answers.country, w = answers.want, d = answers.device;
     var surveysC = (c==='uk'||c==='ca'||c==='au');
     var r = {};
-    if (w === 'game') {
-      r = {page:'merge-game.html', icon:'🎮', title:'The free game is your match',
-           text:'Blitz Merge is free to play and works worldwide — including ' + NAMES[c] + '. No sign-up fee, no catch.'};
-    } else if (c === 'other') {
+    if (c === 'other') {
       var wantTxt = w==='surveys' ? 'The paid surveys we list are only open to the UK, Canada and Australia'
                   : w==='credit' ? 'The free credit score check we list is only open to the United States'
                   : 'The offers we list are country-limited';
-      r = {page:'merge-game.html', icon:'🌍', title:'One honest heads-up first',
-           text: wantTxt + ', so it is not available in your country. The good news: Blitz Merge is free and works worldwide, so that is your match instead.'};
+      r = {page:'https://t.me/naghamoffers', icon:'🌍', title:'One honest heads-up first',
+           text: wantTxt + ', so nothing we list is open in your country right now. Follow our Telegram channel and we will post new offers there as soon as they open for more countries.'};
     } else if (w === 'surveys' && !surveysC) { /* US + surveys */
-      r = {page:'merge-game.html', icon:'🌍', title:'One honest heads-up first',
-           text:'The paid surveys we list are only open to the UK, Canada and Australia, so they are not available in the United States. The good news: Blitz Merge is free and works worldwide, so that is your match instead.'};
+      r = {page:'credit-score-usa.html', icon:'📊', title:'One honest heads-up first',
+           text:'The paid surveys we list are only open to the UK, Canada and Australia, so they are not available in the United States. The free TransUnion credit score check is open to you instead.'};
     } else if (w === 'credit' && c !== 'us') { /* UK/CA/AU + credit */
-      r = {page:'merge-game.html', icon:'🌍', title:'One honest heads-up first',
-           text:'The free credit score check we list is provided by TransUnion for the United States only, so it is not available in ' + NAMES[c] + '. The good news: Blitz Merge is free and works worldwide, so that is your match instead.'};
+      r = {page:'surveys-uk-ca-au.html', icon:'📝', title:'One honest heads-up first',
+           text:'The free credit score check we list is provided by TransUnion for the United States only, so it is not available in ' + NAMES[c] + '. The paid surveys we list are open to you instead.'};
     } else if (w === 'credit' && c === 'us') {
       r = {page:'credit-score-usa.html', icon:'📊', title:'Your match: the free credit score check',
            text:'You are in the United States, so you qualify for the free TransUnion credit score check. It costs nothing and you sign up on TransUnion\u2019s own site.'};
@@ -185,15 +180,13 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-si
         r = {page:'surveys-uk-ca-au.html', icon:'📝', title:'Start here: paid surveys',
              text:'For visitors from ' + NAMES[c] + ', paid surveys are the best place to start. Your first survey takes about 10 minutes and joining is free.'};
       } else {
-        r = {page:'merge-game.html', icon:'🎮', title:'Start here: the free game',
-             text:'Blitz Merge is free to play and works worldwide — including ' + NAMES[c] + '.'};
+        r = {page:'https://t.me/naghamoffers', icon:'🌍', title:'Nothing open in your country yet',
+             text:'Follow our Telegram channel and we will post new offers there as soon as they open for more countries.'};
       }
     }
-    if (r.page === 'merge-game.html') {
-      r.note = (d === 'computer')
-        ? 'One tip: Blitz Merge is played on a phone or tablet — the next page has a QR code so you can open it on your phone.'
-        : 'You are on a phone or tablet already, so you can start playing straight away.';
-      r.cta = 'See the free game →';
+    if (r.page.indexOf('t.me') !== -1) {
+      r.note = 'Free to follow — no spam, only new offers and honest tips.';
+      r.cta = 'Follow on Telegram →';
     } else if (r.page === 'credit-score-usa.html') {
       r.note = 'Free to check — no payment and no obligation.';
       r.cta = 'Check my free credit score →';
